@@ -42,7 +42,7 @@ Welcome to the drone_swarm_model wiki!
 ```
 xqueue_body = {
     'score': integer,        // оценка, результат проверки [0,1]
-    'msg': string            // сообщение об ошибках / логи
+    'msg': string            // фидбек проверки (сообщения об ошибках / логи)
 }
 ```
 
