@@ -38,6 +38,13 @@ Welcome to the drone_swarm_model wiki!
     }
 }
 ```
+- Что нужно отправить в качестве ответа - формат для ответа XQueue (`/put_result`)
+```
+xqueue_body = {
+    'score': integer,        // оценка, результат проверки [0,1]
+    'msg': string            // сообщение об ошибках / логи
+}
+```
 
 ## measurement
 ### State of art
