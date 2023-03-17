@@ -16,7 +16,7 @@ Welcome to the drone_swarm_model wiki!
 
 ### XQueue-client
 - https://github.com/openedx/xqueue-watcher
-- Формат данных от XQueue (тело ответа на POST-запрос)
+- Формат данных от XQueue (тело ответа на GET-запрос `/xqueue/get_submission`)
 ```
 {
     'return_code': integer,        // 0 - ok, 1 - not ok (empty queue, for example)
@@ -38,7 +38,7 @@ Welcome to the drone_swarm_model wiki!
     }
 }
 ```
-- Что нужно отправить в качестве ответа - формат для ответа XQueue (`/put_result`)
+- Что нужно отправить в качестве ответа - формат для ответа XQueue (POST запрос на `/xqueue/put_result`)
 ```
 xqueue_body = {
     'score': integer,        // оценка, результат проверки [0,1]
