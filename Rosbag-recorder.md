@@ -1,5 +1,17 @@
 # Rosbag_recorder.py
 ## Запуск
+Версия dev
+
+Запуск узла rosbag записи для дрона для одного топика
+```sh
+rosrun camera_controls rosbag_recorder.py drone_name topic_name_without_drone_name
+```
+Запуск узла rosbag записи для дрона для двух топиков
+```sh
+rosrun camera_controls rosbag_recorder.py drone_name topic1_name_without_drone_name topic2_name_without_drone_name
+```
+Новое решение
+
 Запуск узла rosbag записи для дрона для одного топика
 ```sh
 rosrun camera_controls rosbag_recorder.py /topic_name
